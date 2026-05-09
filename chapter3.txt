@@ -1,0 +1,3 @@
+hey I am learning the version control of GIT 
+// Commands of git
+// commit is not file specific 

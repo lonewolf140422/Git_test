@@ -1,0 +1,6 @@
+hey I am learning the version control of GIT 
+// Commands of git 
+// U letter near the file tells that the file is not added to the staging area 
+// Files are still in the working directory 
+// Adding multiple files at the same time
+// . specify everything in the same folder/ directory
