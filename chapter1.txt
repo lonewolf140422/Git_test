@@ -5,3 +5,5 @@ hey I am learning the version control of GIT
 -- git commit - m "message" // Message deifne the change done in the file
                             // Messages written int the present tense
 -- git log 
+
+// alien plot
